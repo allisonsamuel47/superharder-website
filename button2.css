@@ -1,0 +1,69 @@
+p {
+    font-family: monserrat;
+}
+
+.uber-button {
+  background-color: rgb(32, 15, 15);
+  color: white;
+  width: 70px;
+  height: 36px;
+	border: none;
+  border-radius: 2px;
+  font: solid;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.15s;
+	
+}
+    
+.uber-button:hover {
+  background-color:green;
+  color: black;
+}
+
+.uber-button:active {
+  opacity: 0.5;
+  background-color: red;   
+}
+
+.request-button {
+  background-color: rgb(204, 107, 107);
+	color: blue;
+  font-size: 14px;
+  width: 70px;
+  height: 36px;
+  width: 70px;
+  border-radius: 4px;
+  margin-left: 8px; 
+  cursor: pointer;
+	transition opacity: 0.15s;
+	color: 0.15s;
+  al-align: center;
+}	
+				
+.request-button:hover {
+	opacity: 0.8;
+}
+
+.request-button:active {
+	opacity: 0.5;
+}
+	
+.answer-button {
+	background-color: rgb(29, 155, 240);
+	color: white;
+	height: 36px;
+	font-size: 16px;
+	border: none;
+	border-radius: 18px;
+	width: 70px;
+	font-size: 15px;
+	cursor: pointer;
+	margin-left: 8px;
+	font-weight: bold;
+	transition :box-shadow 0.15s;
+}
+			
+.answer-button:hover {
+	box-shadow: 5px, 5px, 5px rgba(0, 0, 0, 0.15);
+	}
